@@ -1,0 +1,8 @@
+source,target,links
+TableA,TableB,5
+TableB,TableC,3
+TableA,TableC,2
+TableC,TableD,4
+TableD,TableE,1
+TableB,TableE,2
+TableA,TableD,3
